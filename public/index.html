@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sistema de Coleta - Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <div class="min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl bg-white rounded-2xl shadow-lg p-6">
+      <div class="flex items-center justify-between mb-4">
+        <h1 class="text-2xl font-semibold">Sistema de Coleta</h1>
+        <div id="userBox" class="text-sm"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Auth -->
+        <div class="p-4 border rounded-lg">
+          <h2 class="font-medium mb-2">Acesso</h2>
+          <div id="authArea"></div>
+        </div>
+
+        <!-- Actions -->
+        <div class="p-4 border rounded-lg">
+          <h2 class="font-medium mb-2">Ações</h2>
+          <div class="space-y-2">
+            <button id="btnNewMaterial" class="w-full py-2 rounded-xl bg-indigo-600 text-white">Registrar Material</button>
+            <button id="btnViewMaterials" class="w-full py-2 rounded-xl border">Ver Materiais</button>
+            <button id="btnStockReport" class="w-full py-2 rounded-xl border">Relatório de Estoque</button>
+            <button id="btnQuote" class="w-full py-2 rounded-xl border">Fazer Cotação</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mainArea" class="mt-6"></div>
+      <div class="font-semibold">Roberto Carlos Pereira Góes</div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
